@@ -6,11 +6,12 @@ updates:
       interval: weekly
     groups:
       all:
-        dependency-type: "production"
+        patterns:
+          - "*"
   - package-ecosystem: bundler
     directory: /
     schedule:
       interval: weekly
     groups:
       all:
-        dependency-type: "production"
+        dependency-type: "all"
