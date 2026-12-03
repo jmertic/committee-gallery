@@ -1,3 +1,8 @@
+<style>
+	.grid-design.outer {
+		align-items: stretch !important;
+	}
+</style>
 {% for committee_member in include.committee_members %}
 {% assign remainder = forloop.index | modulo: 4 %}
 {% if forloop.first %}
